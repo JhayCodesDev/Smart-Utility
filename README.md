@@ -71,20 +71,14 @@ http://127.0.0.1:5000
 
 ## 📁 Project Structure
 
-```smart-utility/
+```text
+smart-utility/
 │
-├── app.py
-├── README.md
-├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
-│       ├── home.png
-│       ├── password-generator.png
-│       └── number-converter.png
-│
-└── templates/
-    ├── index.html
+├── __pycache__/          # Python bytecode cache
+├── static/               # CSS, images, and other static assets
+├── templates/            # HTML templates
+├── README.md             # Project documentation
+└── app.py                # Main Flask application
 ```
 
 ---
