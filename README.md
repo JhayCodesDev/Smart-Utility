@@ -22,9 +22,16 @@ A lightweight utility web application built with **Python** and **Flask** that p
 
 ---
 
-## 📸 Screenshot
+## 📸 Screenshots
 
-> Add screenshots here.
+### Home
+![Home](static/images/home.png)
+
+### Password Generator
+![Password Generator](static/images/password-generator.png)
+
+### Number Converter
+![Number Converter](static/images/number-converter.png)
 
 ---
 
@@ -33,7 +40,7 @@ A lightweight utility web application built with **Python** and **Flask** that p
 ### Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/JhayCodesDev/smart-utility>
 ```
 
 ### Navigate into the project
@@ -64,13 +71,20 @@ http://127.0.0.1:5000
 
 ## 📁 Project Structure
 
-```text
-Smart-Utility/
+```smart-utility/
 │
 ├── app.py
-├── templates/
+├── README.md
 ├── static/
-└── README.md
+│   ├── css/
+│   ├── js/
+│   └── images/
+│       ├── home.png
+│       ├── password-generator.png
+│       └── number-converter.png
+│
+└── templates/
+    ├── index.html
 ```
 
 ---
